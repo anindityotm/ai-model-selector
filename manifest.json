@@ -1,0 +1,37 @@
+{
+  "id": "./",
+  "name": "AI Model Selector",
+  "short_name": "AI Selector",
+  "description": "Pemilih kombinasi model dan level effort AI berbasis 9 parameter terkalibrasi (Claude, ChatGPT, Gemini).",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0c1720",
+  "theme_color": "#0b3450",
+  "categories": [
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
